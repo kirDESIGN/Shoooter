@@ -153,7 +153,7 @@ ans2 = QRadioButton('Смурфы')
 ans3 = QRadioButton('Чульмцы')
 ans4 = QRadioButton('Алеуты')
 
-lb_correct = QLabel('НЕВЕРНО!')
+lb_correct = QLabel('НЕПРАВИЛЬНО!')
 
 layRes.addWidget(lb_correct, alignment=Qt.AlignCenter)
 layState.addWidget(state, alignment=Qt.AlignCenter) 
